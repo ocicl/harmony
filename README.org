@@ -4,7 +4,7 @@ A Common Lisp sound system
 
 |---------+------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/harmony.git |
-| commit  | b1e0602                                        |
+| commit  | 9a339ba                                        |
 | systems | harmony                                        |
 |---------+------------------------------------------------|
    
